@@ -1,0 +1,14 @@
+build/
+*.exe
+.vs/
+.ropeproject/
+.ipynb_checkpoints/
+*.swp
+*~
+
+/Documentation/**/*.aux
+/Documentation/**/*.dvi
+/Documentation/**/*.log
+/Documentation/**/*.out
+/Documentation/**/*.synctex.gz
+/Documentation/**/*.toc
